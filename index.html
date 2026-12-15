@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kākāpō Store: desktop tools for Windows</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--peach:#ffe5cc;--red:#ff3636;--blue:#3d52ff;--lime:#d4ff1f;--pink:#ff6ad5;--ink:#171214}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--peach);color:var(--ink);font:17px/1.55 'Space Grotesk',system-ui,sans-serif;overflow-x:hidden}
+nav{display:flex;gap:22px;justify-content:center;align-items:center;flex-wrap:wrap;padding:12px;background:var(--blue);color:#fff;font-weight:700;position:sticky;top:0;z-index:5}
+a{color:inherit;text-decoration:none}
+.btn{background:var(--lime);color:var(--ink);border:3px solid var(--ink);box-shadow:6px 6px 0 var(--ink);padding:12px 30px;display:inline-block;font-weight:700;transform:rotate(-2deg)}
+.btn:hover{transform:rotate(2deg)}
+nav .btn{padding:2px 14px;box-shadow:3px 3px 0 var(--ink)}
+:focus-visible{outline:4px solid var(--pink);outline-offset:3px}
+section{padding:80px max(20px,calc(50% - 520px));text-align:center;position:relative;scroll-margin-top:40px}
+h1,h2{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase}
+h1{color:var(--red);font-size:clamp(70px,17vw,250px);line-height:.95;position:relative;z-index:1}
+h1 span{display:block;color:var(--blue);text-shadow:6px 6px 0 var(--lime)}
+h2{font-size:clamp(48px,9vw,110px);line-height:1.05;margin-bottom:28px;color:var(--red)}
+h3{font:400 30px Anton,Impact,sans-serif;text-transform:uppercase}
+.lead{font-size:22px;max-width:620px;margin:22px auto 30px;position:relative;z-index:1;background:var(--peach);padding:8px}
+.doodle{position:absolute;width:clamp(90px,16vw,220px);fill:none;stroke-width:7;stroke-linecap:round}
+#about{background:var(--red);color:#fff}
+#about h2{color:var(--lime)}
+#about .lead{background:none}
+#features{background:var(--blue);color:#fff}
+#features h2{color:var(--pink)}
+#faq h2{color:var(--blue)}
+#start{background:var(--lime)}
+#start .lead{background:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px;text-align:left}
+.grid div{background:#fff;color:var(--ink);border:3px solid var(--ink);box-shadow:10px 10px 0 var(--ink);padding:26px;transform:rotate(-1.5deg)}
+.grid div:nth-child(3n+2){background:var(--lime);transform:rotate(1.5deg)}
+.grid div:nth-child(3n){background:var(--pink)}
+details{text-align:left;background:#fff;border:3px solid var(--ink);box-shadow:6px 6px 0 var(--blue);padding:18px;max-width:700px;margin:0 auto 20px}
+details:nth-of-type(even){box-shadow:6px 6px 0 var(--red)}
+summary{cursor:pointer;font-weight:700}
+h1,.doodle{animation:float 4s ease-in-out infinite alternate}
+h1{animation-name:drop;animation-duration:1s;animation-iteration-count:1;animation-timing-function:cubic-bezier(.3,1.6,.5,1)}
+.doodle:nth-of-type(2){animation-delay:-2s}
+@keyframes drop{from{transform:translateY(-60px) rotate(-3deg);opacity:0}}
+@keyframes float{from{transform:rotate(-7deg)}to{transform:translateY(16px) rotate(7deg)}}
+section>.btn{animation:wiggle 3s infinite}
+@keyframes wiggle{80%,100%{rotate:0deg}84%,92%{rotate:-5deg}88%,96%{rotate:5deg}}
+.grid div{transition:translate .25s}.grid div:hover{translate:0 -10px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.blob{position:absolute;background:var(--blue);opacity:.85}
+</style>
+</head>
+<body>
+<nav>
+  <b>Kākāpō Store</b>
+  <a href="#about">About</a><a href="#how">How it works</a><a href="#features">Features</a><a href="#faq">Questions</a>
+  <a class="btn" href="signup.html">Get started</a>
+</nav>
+
+<section>
+  <svg class="doodle" style="left:2%;top:30px" viewBox="0 0 200 200" stroke="#171214" aria-hidden="true"><path d="M20 90 60 40 70 110 120 30 125 120 180 60"/></svg>
+  <svg class="doodle" style="right:3%;top:20px" viewBox="0 0 200 200" stroke="#3d52ff" aria-hidden="true"><path d="M100 20Q180 40 100 90T100 165"/><circle cx="100" cy="176" r="16" fill="#d4ff1f"/></svg>
+  <svg class="doodle" style="left:4%;bottom:20px" viewBox="0 0 200 200" stroke="#ff6ad5" aria-hidden="true"><path d="M100 100q20-5 15 15t-35 5q-20-35 20-50t55 30q5 55-55 65t-80-45"/></svg>
+  <div class="blob" style="left:38%;top:0;width:24%;height:200px" aria-hidden="true"></div>
+  <h1>Pull a rope<span>Summon magic</span></h1>
+  <p class="lead">Psst… there’s a rope hiding above your screen. Meet Tugg. Give it a yank and your favourite website, app or file comes tumbling in.</p>
+  <a class="btn" href="signup.html">Yes, I want to pull it!</a>
+</section>
+
+<section id="about">
+  <h2>Who’s behind the rope?</h2>
+  <p class="lead">Hi, I’m Manojkumar R, an AI and ML student in India. I think boring clicks deserve a little joy. Kākāpō Store is my cosy nest for curious desktop toys, and Tugg is the first one to hatch.</p>
+</section>
+
+<section id="how">
+  <h2>Three steps to giggles</h2>
+  <div class="grid">
+    <div><h3>1. Whisper the spell</h3><p>Press Ctrl + Alt + R, or click the tray icon. The rope drops from the top of your screen.</p></div>
+    <div><h3>2. Grab and tug</h3><p>Grab the brass knob and pull it down until the ring shows.</p></div>
+    <div><h3>3. Let it fly</h3><p>Let go. Your chosen website, app or file opens and the rope goes away.</p></div>
+  </div>
+</section>
+
+<section id="features">
+  <h2>Little delights inside</h2>
+  <div class="grid">
+    <div><h3>Open your happy place</h3><p>Set a web link, a program, a file or a folder.</p></div>
+    <div><h3>Your secret handshake</h3><p>Change the keyboard shortcut in Settings, and use Test pull to try your target.</p></div>
+    <div><h3>Look out below!</h3><p>With Chrome chosen, the new window can drop in from the top.</p></div>
+    <div><h3>Quiet as a mouse</h3><p>It lives in the tray and does not take keyboard focus. Press Esc to dismiss it.</p></div>
+    <div><h3>It follows you</h3><p>The rope appears on the screen where your mouse is.</p></div>
+    <div><h3>Your secrets stay yours</h3><p>The screen picture used for the falling effect stays in memory and is not saved or sent.</p></div>
+  </div>
+</section>
+
+<section id="faq">
+  <h2>Curious? Ask away</h2>
+  <details><summary>Which computers can run it?</summary><p>Windows. It has been tested on Windows 10.</p></details>
+  <details><summary>Is it free?</summary><p>Yes. Tugg is free and uses the MIT licence.</p></details>
+  <details><summary>Why does Windows show a warning?</summary><p>The installer is not code-signed. Click “More info”, then “Run anyway” if you downloaded it from the official page.</p></details>
+  <details><summary>Do I need Chrome?</summary><p>No. Your default browser works. Chrome is only needed for the falling-window effect.</p></details>
+</section>
+
+<section id="start">
+  <h2>Go on, you know you want to</h2>
+  <p class="lead">Your rope is waiting. <a href="signup.html"><b><u>Join the nest →</u></b></a></p>
+</section>
+</body>
+</html>

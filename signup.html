@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Join the nest: Kākāpō Store</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--peach:#ffe5cc;--red:#ff3636;--blue:#3d52ff;--lime:#d4ff1f;--pink:#ff6ad5;--ink:#171214}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--peach);color:var(--ink);font:17px/1.55 'Space Grotesk',system-ui,sans-serif;overflow-x:hidden}
+nav{display:flex;gap:22px;justify-content:center;align-items:center;flex-wrap:wrap;padding:12px;background:var(--blue);color:#fff;font-weight:700;position:sticky;top:0;z-index:5}
+a{color:inherit;text-decoration:none}
+.btn{background:var(--lime);color:var(--ink);border:3px solid var(--ink);box-shadow:6px 6px 0 var(--ink);padding:12px 30px;display:inline-block;font-weight:700;transform:rotate(-2deg)}
+.btn:hover{transform:rotate(2deg)}
+nav .btn{padding:2px 14px;box-shadow:3px 3px 0 var(--ink)}
+:focus-visible{outline:4px solid var(--pink);outline-offset:3px}
+section{padding:80px max(20px,calc(50% - 520px));text-align:center;position:relative;scroll-margin-top:40px}
+h1,h2{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase}
+h1{color:var(--red);font-size:clamp(70px,17vw,250px);line-height:.95;position:relative;z-index:1}
+h1 span{display:block;color:var(--blue);text-shadow:6px 6px 0 var(--lime)}
+h2{font-size:clamp(48px,9vw,110px);line-height:1.05;margin-bottom:28px;color:var(--red)}
+h3{font:400 30px Anton,Impact,sans-serif;text-transform:uppercase}
+.lead{font-size:22px;max-width:620px;margin:22px auto 30px;position:relative;z-index:1;background:var(--peach);padding:8px}
+.doodle{position:absolute;width:clamp(90px,16vw,220px);fill:none;stroke-width:7;stroke-linecap:round}
+#about{background:var(--red);color:#fff}
+#about h2{color:var(--lime)}
+#about .lead{background:none}
+#features{background:var(--blue);color:#fff}
+#features h2{color:var(--pink)}
+#faq h2{color:var(--blue)}
+#start{background:var(--lime)}
+#start .lead{background:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px;text-align:left}
+.grid div{background:#fff;color:var(--ink);border:3px solid var(--ink);box-shadow:10px 10px 0 var(--ink);padding:26px;transform:rotate(-1.5deg)}
+.grid div:nth-child(3n+2){background:var(--lime);transform:rotate(1.5deg)}
+.grid div:nth-child(3n){background:var(--pink)}
+details{text-align:left;background:#fff;border:3px solid var(--ink);box-shadow:6px 6px 0 var(--blue);padding:18px;max-width:700px;margin:0 auto 20px}
+details:nth-of-type(even){box-shadow:6px 6px 0 var(--red)}
+summary{cursor:pointer;font-weight:700}
+h1,.doodle{animation:float 4s ease-in-out infinite alternate}
+h1{animation-name:drop;animation-duration:1s;animation-iteration-count:1;animation-timing-function:cubic-bezier(.3,1.6,.5,1)}
+.doodle:nth-of-type(2){animation-delay:-2s}
+@keyframes drop{from{transform:translateY(-60px) rotate(-3deg);opacity:0}}
+@keyframes float{from{transform:rotate(-7deg)}to{transform:translateY(16px) rotate(7deg)}}
+section>.btn{animation:wiggle 3s infinite}
+@keyframes wiggle{80%,100%{rotate:0deg}84%,92%{rotate:-5deg}88%,96%{rotate:5deg}}
+.grid div{transition:translate .25s}.grid div:hover{translate:0 -10px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.blob{position:absolute;background:var(--blue);opacity:.85}
+form{max-width:440px;margin:30px auto 0;background:#fff;border:3px solid var(--ink);box-shadow:12px 12px 0 var(--blue);padding:28px;text-align:left}
+label{display:block;font-weight:700;margin-bottom:14px}
+input{display:block;width:100%;margin-top:4px;padding:12px;border:3px solid var(--ink);font:inherit}
+input:focus{background:var(--lime)}
+[hidden]{display:none!important}
+button{font:inherit;cursor:pointer}
+form .btn{width:100%}
+#swap{background:none;border:0;text-decoration:underline;color:var(--blue);font-weight:700;display:block;margin:20px auto 0}
+#msg{margin-top:14px;font-weight:700;text-align:center;color:#b00020}
+</style>
+</head>
+<body>
+<nav><b>Kākāpō Store</b><a href="index.html">Back home</a><a href="store.html">Store</a></nav>
+<section>
+  <svg class="doodle" style="left:4%;top:40px" viewBox="0 0 200 200" stroke="#ff6ad5" aria-hidden="true"><path d="M100 100q20-5 15 15t-35 5q-20-35 20-50t55 30q5 55-55 65t-80-45"/></svg>
+  <svg class="doodle" style="right:4%;bottom:40px" viewBox="0 0 200 200" stroke="#3d52ff" aria-hidden="true"><path d="M100 20Q180 40 100 90T100 165"/><circle cx="100" cy="176" r="16" fill="#d4ff1f"/></svg>
+  <h2 id="title">Hatch your account</h2>
+  <p id="sub">One tiny form, then the rope is yours.</p>
+  <form id="auth">
+    <label id="nameRow">What should we call you?<input id="name" autocomplete="name" required></label>
+    <label>Email<input id="email" type="email" autocomplete="email" required></label>
+    <label>Secret password<input id="pass" type="password" minlength="8" autocomplete="new-password" required></label>
+    <button class="btn" id="submit">Let me in!</button>
+    <button type="button" id="swap">Already in the nest? Log in</button>
+    <p id="msg" role="status"></p>
+  </form>
+</section>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+// Paste your two values here later. Never paste the secret key.
+const SUPABASE_URL='https://nbhuirpouqfhnulnyidr.supabase.co';
+const SUPABASE_KEY='sb_publishable_zkoryIf5a0n6oomU8QVjmA_O1eilC5B';
+const $=id=>document.getElementById(id);
+let login=false,db=null;
+try{db=supabase.createClient(SUPABASE_URL,SUPABASE_KEY)}catch{}
+$('swap').onclick=()=>{
+  login=!login;
+  $('title').textContent=login?'Welcome back':'Hatch your account';
+  $('sub').textContent=login?'The rope missed you.':'One tiny form, then the rope is yours.';
+  $('nameRow').hidden=login;$('name').required=!login;
+  $('pass').autocomplete=login?'current-password':'new-password';
+  $('swap').textContent=login?'New here? Create an account':'Already in the nest? Log in';
+  $('msg').textContent='';
+};
+$('auth').onsubmit=async e=>{
+  e.preventDefault();
+  if(!db){$('msg').textContent='Accounts are not switched on yet.';return}
+  $('msg').textContent='Flapping…';
+  const email=$('email').value.trim(),password=$('pass').value;
+  const {data,error}=login
+    ?await db.auth.signInWithPassword({email,password})
+    :await db.auth.signUp({email,password,options:{data:{name:$('name').value.trim()}}});
+  if(error)$('msg').textContent=error.message;
+  else if(data.session)location.href='store.html';
+  else $('msg').textContent='Check your email to confirm your account.';
+};
+</script>
+</body>
+</html>
