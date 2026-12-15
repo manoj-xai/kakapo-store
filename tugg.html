@@ -73,7 +73,7 @@ ol{padding-left:22px;margin:14px 0 24px}li{margin-bottom:10px}
       <p><b>See it in action.</b></p>
       <div class="ropebox">
         <b>Go on… pull me!</b>
-        <canvas id="rope" aria-label="Demo rope. Pull it down to open the download page."></canvas>
+        <canvas id="rope" aria-label="Demo rope. Pull it for fun."></canvas>
         <b class="tag">So tuggable</b>
       </div>
     </div>
@@ -103,7 +103,6 @@ c.onpointerdown=e=>{at(e);if(Math.hypot(m.x-pts[N].x,m.y-pts[N].y)<40){drag=true
 c.onpointermove=at;
 c.onpointerup=()=>{
   if(!drag)return;drag=false;c.style.cursor='grab';
-  if(Math.hypot(pts[N].x-W/2,pts[N].y)>N*SEG*1.15)location.href=document.querySelector('.steps .btn').href;
 };
 c.onpointercancel=()=>{drag=false;c.style.cursor='grab'};
 function frame(){
