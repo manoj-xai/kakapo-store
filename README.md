@@ -1,6 +1,6 @@
 # Kākāpō Store
 
-A colourful, maximalist website for fun desktop tools. The first tool on the shelf is **Tugg**, a rope launcher for Windows.
+A colourful, maximalist website for fun desktop tools. On the shelf: **Tugg**, a rope launcher, and **Fishbowl**, a clipboard aquarium, both for Windows.
 
 **Live site:** https://manoj-xai.github.io/kakapo-store/
 
@@ -10,6 +10,7 @@ A colourful, maximalist website for fun desktop tools. The first tool on the she
 - **Sign up and log in** powered by Supabase
 - **Store page** that lists the tools
 - **Tugg page** with a demo video, an interactive rope and install steps
+- **Fishbowl page** with a demo video and install steps
 
 ## Pages
 
@@ -19,6 +20,8 @@ A colourful, maximalist website for fun desktop tools. The first tool on the she
 | `signup.html` | Sign up and log in |
 | `store.html` | The store |
 | `tugg.html` | Tugg product page |
+| `fishbowl.html` | Fishbowl product page |
+| `fishbowl-demo.mp4` | Demo video shown on the Fishbowl page |
 | `demo.mp4` | Demo video shown on the Tugg page |
 
 ## Built with
@@ -54,6 +57,10 @@ Use only the **publishable** key in the website. Never put the secret key in the
 ## About Tugg
 
 Tugg is a small Windows app. Press a shortcut, pull the rope, and your chosen website, app or file opens. Download it from the [latest release](https://github.com/manoj-xai/tugg/releases/latest).
+
+## About Fishbowl
+
+Fishbowl is a desktop fish tank for Windows. Copied text swims as a sea animal, and secrets are swallowed by a pelican eel. Download it from the [latest release](https://github.com/manoj-xai/Fishbowl/releases/latest).
 
 ## Author
 
