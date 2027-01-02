@@ -80,7 +80,6 @@ ol{padding-left:22px;margin:14px 0 24px}li{margin-bottom:10px}
         <textarea id="tx" rows="3" placeholder="Paste or type anything here" aria-label="Paste or type text to see its sea animal"></textarea>
         <canvas id="tc" aria-label="The sea animal made from your text"></canvas>
         <p id="ti" role="status"></p>
-        <p>Riddle: a copy of <b>exactly 300</b> characters hatches something legendary.</p>
       </div>
     </div>
     <div class="steps">
@@ -785,7 +784,7 @@ function hatch(){
   if(!t.trim()){f=null;info.textContent='Nothing hatched yet.';return}
   let seed=7;for(const ch of t)seed=(seed*31+ch.codePointAt(0))>>>0;
   f=makeFish(seed,n);f.cloud=buildCloud(f,t,f.scale*FORM);
-  info.textContent=n+' characters: a '+['small','medium','large'][f.slot]+', '+f.rarity+' '+f.sp+'!';
+  info.textContent=n+(n===1?' character: a ':' characters: a ')+['small','medium','large'][f.slot]+', '+f.rarity+' '+f.sp+'!';
 }
 let wait;tx.oninput=()=>{clearTimeout(wait);wait=setTimeout(hatch,250)};
 function loop(time){
