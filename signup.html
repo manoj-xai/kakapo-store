@@ -67,7 +67,7 @@ form .btn{width:100%}
   <svg class="doodle" style="left:4%;top:40px" viewBox="0 0 200 200" stroke="#ff6ad5" aria-hidden="true"><path d="M100 100q20-5 15 15t-35 5q-20-35 20-50t55 30q5 55-55 65t-80-45"/></svg>
   <svg class="doodle" style="right:4%;bottom:40px" viewBox="0 0 200 200" stroke="#3d52ff" aria-hidden="true"><path d="M100 20Q180 40 100 90T100 165"/><circle cx="100" cy="176" r="16" fill="#d4ff1f"/></svg>
   <h2 id="title">Hatch your account</h2>
-  <p id="sub">One tiny form, then the rope is yours.</p>
+  <p id="sub">One tiny form, then the nest is yours.</p>
   <form id="auth">
     <label id="nameRow">What should we call you?<input id="name" autocomplete="name" required></label>
     <label>Email<input id="email" type="email" autocomplete="email" required></label>
@@ -88,7 +88,7 @@ try{db=supabase.createClient(SUPABASE_URL,SUPABASE_KEY)}catch{}
 $('swap').onclick=()=>{
   login=!login;
   $('title').textContent=login?'Welcome back':'Hatch your account';
-  $('sub').textContent=login?'The rope missed you.':'One tiny form, then the rope is yours.';
+  $('sub').textContent=login?'The nest missed you.':'One tiny form, then the nest is yours.';
   $('nameRow').hidden=login;$('name').required=!login;
   $('pass').autocomplete=login?'current-password':'new-password';
   $('swap').textContent=login?'New here? Create an account':'Already in the nest? Log in';
